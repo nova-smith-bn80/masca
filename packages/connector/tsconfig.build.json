@@ -5,6 +5,7 @@
     "removeComments": true,
     "module": "ES2020"
   },
+
   "exclude": [
     // Exclude all test files
   ]
