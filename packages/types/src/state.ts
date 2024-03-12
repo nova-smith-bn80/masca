@@ -38,7 +38,7 @@ export interface MascaState {
   /**
    * Version 1 of Masca state
    */
-  v1: {
+  v2: {
     /**
      * Account specific storage
      */
